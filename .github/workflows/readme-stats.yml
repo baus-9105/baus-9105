@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   update-readme-stats:
-    name: Build & Commit Algolia Stats Cards
+    name: Build & Commit Light Stats Cards
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -23,21 +23,21 @@ jobs:
       - name: Ensure output directory exists
         run: mkdir -p profile
 
-      - name: Generate GitHub Stats Card (Algolia theme)
+      - name: Generate GitHub Stats Card (Light theme)
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=baus-9105&show_icons=true&theme=algolia&hide_border=true
+          options: username=baus-9105&show_icons=true&theme=default
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PAT_TOKEN }}
 
-      - name: Generate Top Languages Card (Algolia theme)
+      - name: Generate Top Languages Card (Light theme)
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: username=baus-9105&layout=compact&langs_count=6&theme=algolia&hide_border=true
+          options: username=baus-9105&layout=compact&langs_count=6&theme=default
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PAT_TOKEN }}
 
       - name: Commit and push updated SVG cards
         run: |
