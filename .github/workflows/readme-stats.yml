@@ -2,7 +2,7 @@ name: Generate GitHub Stats SVGs (jstrieb/github-stats)
 
 on:
   schedule:
-    - cron: "0 0 * * *" # Runs daily at 00:00 UTC
+    - cron: "5 0 * * *" # Runs daily at 00:05 UTC
   workflow_dispatch:
   push:
     branches: ["main"]
@@ -18,27 +18,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout profile repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v4
 
-      - name: Set up Python 3.12
-        uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-
-      - name: Run jstrieb/github-stats generator
+      - name: Download & run jstrieb/github-stats v2.0.1 binary
         env:
           ACCESS_TOKEN: ${{ secrets.PAT_TOKEN }}
-          GITHUB_ACTOR: baus-9105
-          EXCLUDE_FORKED_REPOS: "true"
+          OVERVIEW_OUTPUT_FILE: "generated/overview.svg"
+          LANGUAGES_OUTPUT_FILE: "generated/languages.svg"
+          EXCLUDE_PRIVATE: "false"
+          SILENT: "true"
+          MAX_RETRIES: "5"
         run: |
-          git clone --depth 1 https://github.com/jstrieb/github-stats.git /tmp/github-stats
-          pip install -r /tmp/github-stats/requirements.txt
-          pushd /tmp/github-stats
-          python3 generate_images.py
-          popd
           mkdir -p generated
-          cp /tmp/github-stats/generated/overview.svg generated/overview.svg
-          cp /tmp/github-stats/generated/languages.svg generated/languages.svg
+          curl -fsSL https://github.com/jstrieb/github-stats/releases/download/2.0.1/github-stats_x86_64-linux -o /tmp/github-stats
+          chmod +x /tmp/github-stats
+          /tmp/github-stats
 
       - name: Commit and push generated SVGs
         run: |
