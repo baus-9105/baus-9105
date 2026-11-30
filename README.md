@@ -63,6 +63,8 @@ I'm currently pursuing my **BS in Computer Networking & Telecommunication** at t
 ### 📈 GitHub Stats
 
 <div align="center">
-  <img src="./profile/stats.svg" height="165" alt="GitHub Stats" />
-  <img src="./profile/top-langs.svg" height="165" alt="Top Languages" />
+  <img src="./generated/overview.svg#gh-light-mode-only" alt="GitHub Overview Stats" />
+  <img src="./generated/overview.svg#gh-dark-mode-only" alt="GitHub Overview Stats" />
+  <img src="./generated/languages.svg#gh-light-mode-only" alt="Top Languages" />
+  <img src="./generated/languages.svg#gh-dark-mode-only" alt="Top Languages" />
 </div>
