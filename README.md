@@ -48,10 +48,10 @@ I'm currently pursuing my **BS in Computer Networking & Telecommunication** at t
 
 ### 📂 Featured Projects
 
-#### 🛡️ **[Cloud Resilience Simulator (`resilience-sim`)](https://gitlab.com/baus-9105/resilience-sim)** *(In Progress)*
-> *Hybrid Kubernetes SRE/chaos lab & GitLab Pages telemetry replay visualizer with Go services, k6 load/fault experiments, Prometheus, and AWS Free-Tier Terraform.*
+#### 🛡️ **[Cloud Resilience Simulator (`resilience-sim`)](https://gitlab.com/baus-9105/resilience-sim)** · **[Live Demo](https://baus-9105.gitlab.io/resilience-sim/)**
+> *Kubernetes SRE & chaos lab running Go services under k6 load/fault experiments with Prometheus telemetry capture, SRE runbooks, and a live GitLab Pages replay visualizer.*
 >
-> ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+> ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 
 #### ☸️ **[Microservices Orchestration](https://github.com/baus-9105/yas) & [GitOps Platform](https://github.com/baus-9105/yas-gitops)**
 > *Deployed a microservices architecture to Kubernetes with a full GitOps delivery workflow and automated CI/CD.*
